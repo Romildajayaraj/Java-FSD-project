@@ -1,0 +1,39 @@
+.mood-container{
+text-align:center;
+padding:60px 20px;
+}
+.mood-container h2{
+    color: #080808;
+}
+.mood-buttons{
+margin-top:20px;
+}
+
+.mood-buttons button{
+margin:10px;
+padding:12px 20px;
+border:none;
+border-radius:25px;
+font-size:16px;
+cursor:pointer;
+background:#8ec5fc;
+color:rgb(0, 0, 0);
+transition:0.3s;
+}
+
+.mood-buttons button:hover{
+transform:scale(1.1);
+}
+
+.mood-message{
+margin-top:25px;
+color: black;
+background:rgb(101, 203, 216);
+padding:20px;
+border-radius:5px;
+max-width:500px;
+margin-left:auto;
+margin-right:auto;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+font-size:18px;
+}

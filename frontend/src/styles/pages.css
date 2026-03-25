@@ -1,0 +1,163 @@
+.page-container{
+padding:80px 40px;
+background:linear-gradient(135deg,#23636d,#09b2b8,#0f7c8f);
+text-align:center;
+}
+
+.page-container h1{
+font-size:40px;
+padding-bottom: 20px;
+margin-bottom:20px;
+color:#0e0d0d;
+}
+
+.page-container p{
+    color: white;
+max-width:800px;
+margin:auto;
+padding-bottom: 10px;
+font-size:18px;
+line-height:1.6;
+}
+
+.card-grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+margin-top:40px;
+}
+
+.card-box{
+background:rgb(60, 33, 78);
+padding:40px;
+width:260px;
+border-radius:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card-box:hover{
+transform:translateY(-8px);
+}
+
+.btn{
+margin-top:15px;
+padding:12px 25px;
+border:none;
+border-radius:25px;
+background:#6c8cff;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+.form-box{
+max-width:500px;
+margin:30px auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.form-box input,
+.form-box textarea{
+padding:12px;
+border-radius:10px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+.form-box textarea{
+height:120px;
+resize:none;
+}
+.page-container{
+padding:70px 40px;
+min-height:100vh;
+width: 100%;
+margin:auto;
+text-align:center;
+}
+
+/* Tablet */
+@media (max-width:768px){
+
+.page-container{
+padding:60px 25px;
+}
+
+}
+
+/* Mobile */
+@media (max-width:480px){
+
+.page-container{
+padding:50px 15px;
+}
+
+}
+.chat-box {
+  max-width: 600px;
+  margin: 30px auto;
+  background: #121212;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+}
+
+.messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.my-msg {
+  text-align: right;
+  margin: 10px 0;
+}
+
+.my-msg p {
+  display: inline-block;
+  background: #4caf50;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+}
+
+.other-msg {
+  text-align: left;
+  margin: 10px 0;
+}
+
+.other-msg p {
+  display: inline-block;
+  background: #333;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #333;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.input-area button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
